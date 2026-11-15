@@ -15,7 +15,6 @@ persist.vendor.audio.avs.afe_api_version=2
 persist.vendor.audio.ras.enabled=false
 persist.vendor.audio.ha_proxy.enabled=true
 ro.audio.monitorRotation=true
-ro.vendor.audio.sdk.fluence.nn.enabled=true
 ro.vendor.audio.sdk.fluencetype=none
 ro.vendor.audio.sdk.ssr=false
 vendor.audio.enable.mirrorlink=false
